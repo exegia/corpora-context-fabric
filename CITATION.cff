@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+type: software
+title: corpora-context-fabric
+authors:
+- family-names: De Freitas
+  given-names: Emmanuel
+repository-code: https://github.com/exegia/corpora-context-fabric
+url: https://context-fabric.ai
+abstract: The next evolution of Text-Fabric.
+license: MIT
+references:
+- type: software
+  title: Text-Fabric
+  authors:
+  - family-names: Roorda
+    given-names: Dirk
+  repository-code: https://github.com/annotation/text-fabric
+  notes: Context-Fabric builds on Dirk Roorda's Text-Fabric.
